@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | HUBA Seed Bank</title>
+  <meta name="description" content="Kontaktiere HUBA Seed Bank – Fragen zu Samen, Bestellungen oder Genetik? Wir helfen dir gerne weiter.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar"><div class="container"><a href="mailto:info@hubaseedbank.com">info@hubaseedbank.com</a><div class="social-links"><a href="https://www.facebook.com/hubaseed" target="_blank" rel="noopener">FB</a><a href="https://www.instagram.com/hubaseedbank" target="_blank" rel="noopener">IG</a></div></div></div>
+
+  <header class="header"><div class="container"><a href="index.html" class="logo"><span class="logo-text">HUBA <span>Seed Bank</span></span></a><nav class="nav-links"><a href="index.html">Startseite</a><a href="shop.html">Shop</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html" class="active">Kontakt</a></nav><button class="menu-toggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button></div></header>
+
+  <section class="page-header">
+    <h1>Kontakt</h1>
+    <p>Hast du Fragen? Wir sind für dich da!</p>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#9993;</div>
+          <h3>E-Mail</h3>
+          <p>Schreib uns eine E-Mail und wir antworten in der Regel innerhalb von 24 Stunden.</p>
+          <br>
+          <p><a href="mailto:info@hubaseedbank.com" style="color: var(--lime);">info@hubaseedbank.com</a></p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128222;</div>
+          <h3>Telefon</h3>
+          <p>Du erreichst uns telefonisch für dringende Fragen und Beratung.</p>
+          <br>
+          <p><a href="tel:+447552875355" style="color: var(--lime);">+44 7552 875355</a></p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#127760;</div>
+          <h3>Social Media</h3>
+          <p>Folge uns auf unseren Social-Media-Kanälen für Neuigkeiten und Angebote.</p>
+          <br>
+          <p>
+            <a href="https://www.facebook.com/hubaseed" target="_blank" rel="noopener" style="color: var(--lime);">Facebook</a> &nbsp;|&nbsp;
+            <a href="https://www.instagram.com/hubaseedbank" target="_blank" rel="noopener" style="color: var(--lime);">Instagram</a>
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#128205;</div>
+          <h3>Adresse</h3>
+          <p>HUBA Seed Bank<br>Matécsa Zoltán<br>200 Lea Bridge Road<br>E10 7LN London, UK</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontaktformular -->
+  <section class="section section-navy">
+    <div class="container">
+      <div class="section-title">
+        <h2>Schreib uns eine <span>Nachricht</span></h2>
+        <p>Fragen zu Samen, Genetik, Bestellungen oder Versand? Wir helfen dir gerne weiter.</p>
+      </div>
+      <div style="max-width: 600px; margin: 0 auto;">
+        <form onsubmit="event.preventDefault(); alert('Danke für deine Nachricht! Wir melden uns in Kürze.');" style="display: flex; flex-direction: column; gap: 16px;">
+          <input type="text" placeholder="Dein Name" required style="padding: 12px 16px; background: var(--black); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--white); font-size: 0.95rem; font-family: inherit;">
+          <input type="email" placeholder="Deine E-Mail-Adresse" required style="padding: 12px 16px; background: var(--black); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--white); font-size: 0.95rem; font-family: inherit;">
+          <select style="padding: 12px 16px; background: var(--black); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--gray); font-size: 0.95rem; font-family: inherit;">
+            <option value="">Betreff wählen...</option>
+            <option value="bestellung">Frage zur Bestellung</option>
+            <option value="produkte">Frage zu Produkten / Genetik</option>
+            <option value="versand">Versand & Lieferung</option>
+            <option value="ruecksendung">Rücksendung & Erstattung</option>
+            <option value="sonstiges">Sonstiges</option>
+          </select>
+          <textarea placeholder="Deine Nachricht..." rows="6" required style="padding: 12px 16px; background: var(--black); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: var(--white); font-size: 0.95rem; font-family: inherit; resize: vertical;"></textarea>
+          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Nachricht senden</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <h3>Möchtest du mehr erfahren?</h3>
+      <p>Abonniere unseren Newsletter und erhalte die besten Angebote und Expertentipps!</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Danke für deine Anmeldung!');">
+        <input type="email" placeholder="Deine E-Mail-Adresse" required>
+        <button type="submit">Anmelden</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-col"><h4>HUBA Seed Bank</h4><p>200 Lea Bridge Road<br>E10 7LN London, UK</p><p>Tel: +44 7552 875355<br>E-Mail: info@hubaseedbank.com</p></div><div class="footer-col"><h4>Informationen</h4><ul><li><a href="shop.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li><li><a href="versand.html">Versandinformationen</a></li><li><a href="widerruf.html">Widerrufsbelehrung</a></li></ul></div><div class="footer-col"><h4>Zahlungsmöglichkeiten</h4><div class="payment-methods"><span>Bitcoin</span><span>Überweisung</span><span>Barzahlung</span><span>Nachnahme</span><span>Google Pay</span></div></div></div><div class="footer-bottom">&copy; 2026 HUBA Seed Bank. Alle Rechte vorbehalten.</div></div></footer>
+
+  <div class="cookie-banner"><p>Diese Webseite verwendet Cookies. <a href="datenschutz.html">Mehr erfahren</a></p><button class="cookie-accept">Akzeptieren</button></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
